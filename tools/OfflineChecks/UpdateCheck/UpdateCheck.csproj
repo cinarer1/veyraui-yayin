@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Velopack" Version="1.2.161" />
+    <Compile Include="../../../src/VeyraUI.App/Updates/*.cs" />
+    <Compile Include="HookCheck.cs" />
+    <ProjectReference Include="../../../src/VeyraUI.Presentation/VeyraUI.Presentation.csproj" />
+  </ItemGroup>
+</Project>

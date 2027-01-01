@@ -60,6 +60,22 @@ public static class PresentationTests
 
     public static void Register()
     {
+        Add("ui organize: prepare suggested folders without moving shortcuts", () =>
+        {
+            using var r = new Rig();
+            var before = r.LooseFiles();
+            var organize = r.Main.Organize;
+            True(!organize.HasFolders && organize.PrepareTemplateCommand.CanExecute(null));
+            r.Dialogs.Answer = _ => false;
+            Run(organize.PrepareTemplateCommand.ExecuteAsync());
+            True(!organize.HasFolders, "cancel leaves the layout empty");
+            r.Dialogs.Answer = _ => true;
+            Run(organize.PrepareTemplateCommand.ExecuteAsync());
+            True(organize.HasFolders && organize.HasPlan, "suggestions appear after preparing the layout");
+            True(!organize.PrepareTemplateCommand.CanExecute(null));
+            Eq(string.Join("|", before), string.Join("|", r.LooseFiles()), "shortcuts remain in place");
+        });
+
         Add("ui strings: TR and EN have the same keys, the same placeholders and no empty text", () =>
         {
             Eq("", string.Join(",", Strings.Tr.Keys.Except(Strings.En.Keys).Concat(Strings.En.Keys.Except(Strings.Tr.Keys))));
