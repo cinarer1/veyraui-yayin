@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- TEST-ONLY stand-in for the Microsoft.Data.Sqlite NuGet package (same API subset, backed by the OS libsqlite3).
+       Used only when the environment variable/property UseSqliteShim=true (e.g. a machine without NuGet access).
+       Normal builds use the real Microsoft.Data.Sqlite package. -->
+  <PropertyGroup>
+    <AssemblyName>Microsoft.Data.Sqlite</AssemblyName>
+    <RootNamespace>Microsoft.Data.Sqlite</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+</Project>

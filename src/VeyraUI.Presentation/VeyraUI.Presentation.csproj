@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- UI logic with no WPF dependency: view models, localisation, dialogs/services as interfaces, the backend facade.
+       Everything here is unit-tested on any OS; the WPF project only binds to it. -->
+  <ItemGroup>
+    <ProjectReference Include="..\VeyraUI.Core\VeyraUI.Core.csproj" />
+    <ProjectReference Include="..\VeyraUI.Storage.Sqlite\VeyraUI.Storage.Sqlite.csproj" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(StoreBuild)' == 'true'">
+    <Compile Remove="Updates/**/*.cs" />
+  </ItemGroup>
+</Project>

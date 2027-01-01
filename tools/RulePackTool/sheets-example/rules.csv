@@ -1,0 +1,2 @@
+owner,ownerId,group,weight,field,op,value
+app,example-editor,a,0.9,exeName,equals,exampleeditor.exe

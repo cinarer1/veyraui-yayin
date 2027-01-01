@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\VeyraUI.Core\VeyraUI.Core.csproj" />
+  </ItemGroup>
+  <!-- Normal builds: the real NuGet package (net10.0 compatible). -->
+  <ItemGroup Condition="'$(UseSqliteShim)' != 'true'">
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.11" />
+  </ItemGroup>
+  <!-- Offline test environments only: API-compatible stand-in, see tools/SqliteShim. -->
+  <ItemGroup Condition="'$(UseSqliteShim)' == 'true'">
+    <ProjectReference Include="..\..\tools\SqliteShim\SqliteShim.csproj" />
+  </ItemGroup>
+</Project>
