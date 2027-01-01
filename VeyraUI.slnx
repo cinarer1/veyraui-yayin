@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VeyraUI.App/VeyraUI.App.csproj" />
+    <Project Path="src/VeyraUI.Cli/VeyraUI.Cli.csproj" />
+    <Project Path="src/VeyraUI.Core/VeyraUI.Core.csproj" />
+    <Project Path="src/VeyraUI.Presentation/VeyraUI.Presentation.csproj" />
+    <Project Path="src/VeyraUI.Storage.Sqlite/VeyraUI.Storage.Sqlite.csproj" />
+    <Project Path="src/VeyraUI.Windows/VeyraUI.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VeyraUI.Tests/VeyraUI.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/" />
+  <Folder Name="/tools/Probe/">
+    <Project Path="tools/Probe/VeyraUI.Probe.csproj" />
+  </Folder>
+</Solution>
