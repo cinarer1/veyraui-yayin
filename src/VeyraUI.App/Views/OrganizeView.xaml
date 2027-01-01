@@ -1,0 +1,158 @@
+<UserControl x:Class="VeyraUI.App.Views.OrganizeView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:loc="clr-namespace:VeyraUI.App">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <!-- no folders yet -->
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14" Visibility="{Binding HasFolders, Converter={StaticResource InvBoolToVis}}">
+                <StackPanel>
+                    <TextBlock Text="{loc:T OrganizeNoFolders}" Style="{StaticResource Muted}"/>
+                    <Button Content="{loc:T PrepareTemplateButton}" Command="{Binding PrepareTemplateCommand}" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <!-- plan header -->
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel HorizontalAlignment="Left">
+                            <TextBlock Style="{StaticResource H2}" Text="{Binding Summary}"/>
+                            <TextBlock Style="{StaticResource Muted}" Text="{loc:T OrganizeNothingMoves}" Margin="0,4,0,0"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                            <Button Content="{loc:T SelectAll}" Command="{Binding SelectAllCommand}" CommandParameter="True" Style="{StaticResource SubtleButton}"/>
+                            <Button Content="{loc:T SelectNone}" Command="{Binding SelectAllCommand}" CommandParameter="False" Style="{StaticResource SubtleButton}" Margin="0,0,10,0"/>
+                            <Button Style="{StaticResource PrimaryButton}" Command="{Binding ApplyCommand}" Content="{loc:T ApplyButton}"/>
+                        </StackPanel>
+                    </Grid>
+                    <WrapPanel Margin="0,14,0,0">
+                        <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding IncludeMedium}" Content="{loc:T OptIncludeMedium}" Margin="0,0,28,6" MinWidth="260"/>
+                        <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding AcceptSubfolders}" Content="{loc:T OptSubfolders}" Margin="0,0,28,6" MinWidth="260"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,6,0,0">
+                        <Button Content="{loc:T BindLaunchersButton}" Command="{Binding BindLaunchersCommand}" Margin="0,0,10,0" Visibility="{Binding HasLauncherChoice, Converter={StaticResource BoolToVis}}"/>
+                        <Button Content="{loc:T CreateFoldersButton}" Command="{Binding MaterializeCommand}" Visibility="{Binding HasMissingFolders, Converter={StaticResource BoolToVis}}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- suggested groups -->
+            <ItemsControl ItemsSource="{Binding Groups}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                            <StackPanel>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <CheckBox IsChecked="{Binding IsSelected}" VerticalAlignment="Center"/>
+                                    <StackPanel Grid.Column="1" Margin="14,0">
+                                        <TextBlock Text="{Binding Title}" FontWeight="SemiBold"/>
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Style="{StaticResource GlyphText}" Text="&#xE8B7;" FontSize="13" Foreground="{DynamicResource TextMutedBrush}" Margin="0,0,6,0"/>
+                                            <TextBlock Text="{Binding DestText}" Style="{StaticResource Muted}"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                    <ToggleButton Grid.Column="2" Style="{StaticResource DetailsToggle}" IsChecked="{Binding IsExpanded}" Content="{loc:T GroupDetails}"/>
+                                </Grid>
+                                <ItemsControl ItemsSource="{Binding Moves}" Margin="32,10,0,0" Visibility="{Binding IsExpanded, Converter={StaticResource BoolToVis}}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Grid Margin="0,3">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="2*"/>
+                                                    <ColumnDefinition Width="2*"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Text="{Binding FileName}" TextTrimming="CharacterEllipsis"/>
+                                                <TextBlock Grid.Column="1" Text="{Binding ReasonText}" Style="{StaticResource Muted}" TextTrimming="CharacterEllipsis"/>
+                                                <StackPanel Grid.Column="2" Orientation="Horizontal">
+                                                    <TextBlock Text="{Binding LevelText}" Style="{StaticResource Muted}"/>
+                                                    <TextBlock Text="{Binding ScoreText}" Style="{StaticResource Muted}" Margin="8,0,0,0" MinWidth="40" TextAlignment="Right"/>
+                                                </StackPanel>
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10" Visibility="{Binding Groups.Count, Converter={StaticResource ZeroToVisible}}">
+                <TextBlock Text="{loc:T OrganizeNoSuggestions}" Style="{StaticResource Muted}"/>
+            </Border>
+
+            <!-- needs your input -->
+            <Border Style="{StaticResource Card}" Margin="0,10,0,10" Visibility="{Binding HasAttention, Converter={StaticResource BoolToVis}}">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{loc:T AttentionTitle}"/>
+                    <TextBlock Style="{StaticResource Muted}" Text="{loc:T AttentionHint}" Margin="0,4,0,10"/>
+                    <ItemsControl ItemsSource="{Binding Attention}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Margin="0,4">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding FileName}" FontWeight="SemiBold"/>
+                                        <TextBlock Text="{Binding Why}" Style="{StaticResource Muted}" FontSize="12"/>
+                                    </StackPanel>
+                                    <Button Grid.Column="1" Content="{loc:T TeachButton}" Command="{Binding TeachCommand}"/>
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+
+            <!-- left untouched -->
+            <Border Style="{StaticResource Card}" Margin="0,0,0,10" Visibility="{Binding HasPlan, Converter={StaticResource BoolToVis}}">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{loc:T SkippedTitle}" Margin="0,0,0,8"/>
+                    <ItemsControl ItemsSource="{Binding Skipped}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="0,4">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="{Binding Count}" FontWeight="SemiBold" Margin="0,0,8,0"/>
+                                        <TextBlock Text="{Binding ReasonText}"/>
+                                    </StackPanel>
+                                    <TextBlock Text="{Binding FilesText}" Style="{StaticResource Muted}" FontSize="12" TextTrimming="CharacterEllipsis"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+
+            <!-- history -->
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{loc:T HistoryTitle}" Margin="0,0,0,8"/>
+                    <TextBlock Style="{StaticResource Muted}" Text="{loc:T HistoryEmpty}" Visibility="{Binding History.Count, Converter={StaticResource ZeroToVisible}}"/>
+                    <ItemsControl ItemsSource="{Binding History}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Margin="0,4">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Title}"/>
+                                        <TextBlock Text="{Binding When}" Style="{StaticResource Muted}" FontSize="12"/>
+                                    </StackPanel>
+                                    <Button Grid.Column="1" Content="{loc:T UndoButton}" Command="{Binding UndoCommand}" IsEnabled="{Binding CanUndo}"/>
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

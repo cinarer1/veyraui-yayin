@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <EmbeddedResource Include="Packs\builtin.json" LogicalName="VeyraUI.Core.Packs.builtin.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- public key and address of the rule pack channel; absent until the developer runs "rules-tool keygen" -->
+    <EmbeddedResource Include="Packs\rules.pub" LogicalName="VeyraUI.Core.Packs.rules.pub" Condition="Exists('Packs\rules.pub')" />
+    <EmbeddedResource Include="Packs\report.url" LogicalName="VeyraUI.Core.Packs.report.url" Condition="Exists('Packs\report.url')" />
+    <EmbeddedResource Include="Packs\update.url" LogicalName="VeyraUI.Core.Packs.update.url" Condition="'$(StoreBuild)' != 'true' and Exists('Packs\update.url')" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5956 @@
+{
+ "schemaVersion": 1,
+ "packId": "veyraui.builtin",
+ "version": "2026.12.1",
+ "minAppVersion": "0.1.0",
+ "publishers": [
+  {
+   "id": "adobe",
+   "name": "Adobe",
+   "aliases": [
+    "Adobe Inc.",
+    "Adobe Systems Incorporated",
+    "Adobe Systems"
+   ]
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "aliases": [
+    "Microsoft Corporation"
+   ]
+  },
+  {
+   "id": "google",
+   "name": "Google",
+   "aliases": [
+    "Google LLC",
+    "Google Inc."
+   ]
+  },
+  {
+   "id": "mozilla",
+   "name": "Mozilla",
+   "aliases": [
+    "Mozilla Corporation",
+    "Mozilla Foundation"
+   ]
+  },
+  {
+   "id": "opera",
+   "name": "Opera",
+   "aliases": [
+    "Opera Software AS",
+    "Opera Norway AS"
+   ]
+  },
+  {
+   "id": "brave",
+   "name": "Brave",
+   "aliases": [
+    "Brave Software, Inc.",
+    "Brave Software"
+   ]
+  },
+  {
+   "id": "vivaldi",
+   "name": "Vivaldi",
+   "aliases": [
+    "Vivaldi Technologies AS"
+   ]
+  },
+  {
+   "id": "tor-project",
+   "name": "Tor Project",
+   "aliases": [
+    "The Tor Project, Inc."
+   ]
+  },
+  {
+   "id": "browser-company",
+   "name": "The Browser Company",
+   "aliases": [
+    "The Browser Company of New York"
+   ]
+  },
+  {
+   "id": "jetbrains",
+   "name": "JetBrains",
+   "aliases": [
+    "JetBrains s.r.o."
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "aliases": [
+    "GitHub, Inc."
+   ]
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "aliases": [
+    "The Git Development Community"
+   ]
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "aliases": [
+    "Docker Inc."
+   ]
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "aliases": [
+    "Postman, Inc."
+   ]
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "aliases": [
+    "Node.js Foundation",
+    "OpenJS Foundation"
+   ]
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "aliases": [
+    "Python Software Foundation"
+   ]
+  },
+  {
+   "id": "eclipse",
+   "name": "Eclipse Foundation",
+   "aliases": []
+  },
+  {
+   "id": "apache",
+   "name": "Apache Software Foundation",
+   "aliases": []
+  },
+  {
+   "id": "blender",
+   "name": "Blender Foundation",
+   "aliases": [
+    "Blender Foundation"
+   ]
+  },
+  {
+   "id": "unity",
+   "name": "Unity",
+   "aliases": [
+    "Unity Technologies ApS",
+    "Unity Technologies"
+   ]
+  },
+  {
+   "id": "epic-games",
+   "name": "Epic Games",
+   "aliases": [
+    "Epic Games, Inc.",
+    "Epic Games Inc."
+   ]
+  },
+  {
+   "id": "godot",
+   "name": "Godot Engine",
+   "aliases": []
+  },
+  {
+   "id": "autodesk",
+   "name": "Autodesk",
+   "aliases": [
+    "Autodesk, Inc."
+   ]
+  },
+  {
+   "id": "trimble",
+   "name": "Trimble",
+   "aliases": [
+    "Trimble Inc."
+   ]
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "aliases": [
+    "Figma, Inc."
+   ]
+  },
+  {
+   "id": "blackmagic",
+   "name": "Blackmagic Design",
+   "aliases": [
+    "Blackmagic Design Pty. Ltd."
+   ]
+  },
+  {
+   "id": "obs-project",
+   "name": "OBS Project",
+   "aliases": []
+  },
+  {
+   "id": "gimp",
+   "name": "GIMP",
+   "aliases": [
+    "The GIMP Team"
+   ]
+  },
+  {
+   "id": "krita",
+   "name": "Krita",
+   "aliases": [
+    "Krita Foundation"
+   ]
+  },
+  {
+   "id": "inkscape",
+   "name": "Inkscape",
+   "aliases": [
+    "Inkscape Project"
+   ]
+  },
+  {
+   "id": "serif",
+   "name": "Serif",
+   "aliases": [
+    "Serif (Europe) Ltd",
+    "Affinity"
+   ]
+  },
+  {
+   "id": "discord",
+   "name": "Discord",
+   "aliases": [
+    "Discord Inc."
+   ]
+  },
+  {
+   "id": "whatsapp",
+   "name": "WhatsApp",
+   "aliases": [
+    "WhatsApp Inc.",
+    "WhatsApp LLC"
+   ]
+  },
+  {
+   "id": "slack",
+   "name": "Slack",
+   "aliases": [
+    "Slack Technologies, Inc.",
+    "Slack Technologies, LLC"
+   ]
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "aliases": [
+    "Zoom Video Communications, Inc."
+   ]
+  },
+  {
+   "id": "signal",
+   "name": "Signal",
+   "aliases": [
+    "Signal Messenger, LLC",
+    "Signal Messenger"
+   ]
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "aliases": [
+    "Spotify AB",
+    "Spotify Ltd"
+   ]
+  },
+  {
+   "id": "videolan",
+   "name": "VideoLAN",
+   "aliases": []
+  },
+  {
+   "id": "musicbee",
+   "name": "MusicBee",
+   "aliases": []
+  },
+  {
+   "id": "plex",
+   "name": "Plex",
+   "aliases": [
+    "Plex, Inc."
+   ]
+  },
+  {
+   "id": "kodi",
+   "name": "Kodi",
+   "aliases": [
+    "XBMC Foundation",
+    "Team Kodi"
+   ]
+  },
+  {
+   "id": "igor-pavlov",
+   "name": "Igor Pavlov",
+   "aliases": []
+  },
+  {
+   "id": "rarlab",
+   "name": "RARLAB",
+   "aliases": [
+    "win.rar GmbH",
+    "Alexander Roshal"
+   ]
+  },
+  {
+   "id": "voidtools",
+   "name": "voidtools",
+   "aliases": []
+  },
+  {
+   "id": "sharex",
+   "name": "ShareX",
+   "aliases": [
+    "ShareX Team"
+   ]
+  },
+  {
+   "id": "skillbrains",
+   "name": "Skillbrains",
+   "aliases": []
+  },
+  {
+   "id": "rufus",
+   "name": "Rufus",
+   "aliases": [
+    "Akeo Consulting",
+    "Pete Batard"
+   ]
+  },
+  {
+   "id": "crystaldew",
+   "name": "Crystal Dew World",
+   "aliases": []
+  },
+  {
+   "id": "realix",
+   "name": "REALiX",
+   "aliases": [
+    "Martin Malík - REALiX"
+   ]
+  },
+  {
+   "id": "cpuid",
+   "name": "CPUID",
+   "aliases": [
+    "CPUID, Inc."
+   ]
+  },
+  {
+   "id": "techpowerup",
+   "name": "TechPowerUp",
+   "aliases": []
+  },
+  {
+   "id": "gen-digital",
+   "name": "Gen Digital",
+   "aliases": [
+    "Gen Digital Inc.",
+    "NortonLifeLock Inc.",
+    "Piriform Software Ltd",
+    "Avast Software s.r.o."
+   ]
+  },
+  {
+   "id": "malwarebytes",
+   "name": "Malwarebytes",
+   "aliases": []
+  },
+  {
+   "id": "logitech",
+   "name": "Logitech",
+   "aliases": [
+    "Logitech, Inc.",
+    "Logitech Inc."
+   ]
+  },
+  {
+   "id": "razer",
+   "name": "Razer",
+   "aliases": [
+    "Razer Inc.",
+    "Razer USA Ltd."
+   ]
+  },
+  {
+   "id": "steelseries",
+   "name": "SteelSeries",
+   "aliases": [
+    "SteelSeries ApS"
+   ]
+  },
+  {
+   "id": "corsair",
+   "name": "Corsair",
+   "aliases": [
+    "Corsair Memory, Inc.",
+    "CORSAIR MEMORY, Inc."
+   ]
+  },
+  {
+   "id": "asus",
+   "name": "ASUS",
+   "aliases": [
+    "ASUSTeK Computer Inc."
+   ]
+  },
+  {
+   "id": "msi",
+   "name": "MSI",
+   "aliases": [
+    "Micro-Star International Co., Ltd."
+   ]
+  },
+  {
+   "id": "gigabyte",
+   "name": "Gigabyte",
+   "aliases": [
+    "GIGA-BYTE TECHNOLOGY CO., LTD."
+   ]
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA",
+   "aliases": [
+    "NVIDIA Corporation"
+   ]
+  },
+  {
+   "id": "amd",
+   "name": "AMD",
+   "aliases": [
+    "Advanced Micro Devices, Inc."
+   ]
+  },
+  {
+   "id": "intel",
+   "name": "Intel",
+   "aliases": [
+    "Intel Corporation",
+    "Intel(R) Corporation"
+   ]
+  },
+  {
+   "id": "realtek",
+   "name": "Realtek",
+   "aliases": [
+    "Realtek Semiconductor Corp."
+   ]
+  },
+  {
+   "id": "seiko-epson",
+   "name": "Epson",
+   "aliases": [
+    "Seiko Epson Corporation"
+   ]
+  },
+  {
+   "id": "valve",
+   "name": "Valve",
+   "aliases": [
+    "Valve Corporation"
+   ]
+  },
+  {
+   "id": "ubisoft",
+   "name": "Ubisoft",
+   "aliases": [
+    "Ubisoft Entertainment"
+   ]
+  },
+  {
+   "id": "ea",
+   "name": "Electronic Arts",
+   "aliases": [
+    "Electronic Arts, Inc.",
+    "EA"
+   ]
+  },
+  {
+   "id": "riot",
+   "name": "Riot Games",
+   "aliases": [
+    "Riot Games, Inc.",
+    "Riot Games, Inc"
+   ]
+  },
+  {
+   "id": "blizzard",
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard Entertainment, Inc."
+   ]
+  },
+  {
+   "id": "gog",
+   "name": "GOG",
+   "aliases": [
+    "GOG.com",
+    "GOG sp. z o.o.",
+    "GOG Sp. z o.o."
+   ]
+  },
+  {
+   "id": "roblox",
+   "name": "Roblox",
+   "aliases": [
+    "Roblox Corporation"
+   ]
+  },
+  {
+   "id": "anydesk",
+   "name": "AnyDesk",
+   "aliases": [
+    "AnyDesk Software GmbH"
+   ]
+  },
+  {
+   "id": "bluestacks",
+   "name": "BlueStacks",
+   "aliases": [
+    "BlueStack Systems, Inc.",
+    "BlueStack Systems",
+    "now.gg, Inc."
+   ]
+  },
+  {
+   "id": "kingsoft",
+   "name": "Kingsoft",
+   "aliases": [
+    "Kingsoft Corp.",
+    "WPS SOFTWARE PTE. LTD.",
+    "Kingsoft Office Software"
+   ]
+  },
+  {
+   "id": "geek-software",
+   "name": "geek software",
+   "aliases": [
+    "geek software GmbH"
+   ]
+  },
+  {
+   "id": "jam-software",
+   "name": "JAM Software",
+   "aliases": []
+  },
+  {
+   "id": "monster",
+   "name": "Monster Notebook",
+   "aliases": [
+    "Monster Notebook Inc.",
+    "MonsterNotebook"
+   ]
+  },
+  {
+   "id": "nmap",
+   "name": "Nmap Project",
+   "aliases": [
+    "Insecure.Com LLC"
+   ]
+  },
+  {
+   "id": "openrgb",
+   "name": "OpenRGB",
+   "aliases": []
+  },
+  {
+   "id": "planetvpn",
+   "name": "PlanetVPN",
+   "aliases": []
+  },
+  {
+   "id": "wallpaper-engine",
+   "name": "Wallpaper Engine",
+   "aliases": [
+    "Wallpaper Engine Team"
+   ]
+  },
+  {
+   "id": "wemod",
+   "name": "WeMod",
+   "aliases": []
+  },
+  {
+   "id": "wiresock",
+   "name": "WireSock",
+   "aliases": [
+    "WireSock Foundation"
+   ]
+  },
+  {
+   "id": "jrsoftware",
+   "name": "Inno Setup",
+   "aliases": [
+    "jrsoftware.org"
+   ]
+  },
+  {
+   "id": "cheat-engine",
+   "name": "Cheat Engine",
+   "aliases": [
+    "Cheat Engine EZ"
+   ]
+  },
+  {
+   "id": "rockstar",
+   "name": "Rockstar Games",
+   "aliases": []
+  }
+ ],
+ "platforms": [
+  {
+   "id": "steam",
+   "name": "Steam",
+   "publisherId": "valve",
+   "rules": [
+    {
+     "weight": 0.75,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\steamapps\\common\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "steam"
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "steam.exe"
+      },
+      {
+       "field": "args",
+       "op": "regex",
+       "value": "-applaunch\\s+\\d+"
+      }
+     ]
+    },
+    {
+     "weight": 0.75,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\steamapps\\common\\"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epic-games",
+   "name": "Epic Games",
+   "publisherId": "epic-games",
+   "rules": [
+    {
+     "weight": 0.55,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\epic games\\"
+      }
+     ]
+    },
+    {
+     "weight": 0.55,
+     "all": [
+      {
+       "field": "iconPath",
+       "op": "contains",
+       "value": "\\epic games\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "com.epicgames.launcher"
+      }
+     ]
+    },
+    {
+     "weight": 0.6,
+     "all": [
+      {
+       "field": "kind",
+       "op": "equals",
+       "value": "url"
+      },
+      {
+       "field": "iconPath",
+       "op": "contains",
+       "value": "\\epic games\\"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubisoft-connect",
+   "name": "Ubisoft Connect",
+   "publisherId": "ubisoft",
+   "rules": [
+    {
+     "weight": 0.75,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\ubisoft game launcher\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "uplay"
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "ubisoft-connect"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ea-app",
+   "name": "EA App",
+   "publisherId": "ea",
+   "rules": [
+    {
+     "weight": 0.7,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\ea games\\"
+      }
+     ]
+    },
+    {
+     "weight": 0.7,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\electronic arts\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "origin2"
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "origin"
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "link2ea"
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "eadesktop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "riot-games",
+   "name": "Riot Games",
+   "publisherId": "riot",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\riot games\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "args",
+       "op": "contains",
+       "value": "--launch-product="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xbox",
+   "name": "Xbox",
+   "publisherId": "microsoft",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\xboxgames\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "url",
+       "op": "startsWith",
+       "value": "ms-xbl-"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battle-net",
+   "name": "Battle.net",
+   "publisherId": "blizzard",
+   "rules": [
+    {
+     "weight": 0.7,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\battle.net\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "args",
+       "op": "regex",
+       "value": "--exec=\"?launch"
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "battlenet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gog-galaxy",
+   "name": "GOG Galaxy",
+   "publisherId": "gog",
+   "rules": [
+    {
+     "weight": 0.6,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\gog galaxy\\"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "\\gog games\\"
+      }
+     ]
+    }
+   ],
+   "gameRules": [
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "args",
+       "op": "contains",
+       "value": "/gameid="
+      }
+     ]
+    },
+    {
+     "weight": 0.9,
+     "all": [
+      {
+       "field": "urlScheme",
+       "op": "equals",
+       "value": "goggalaxy"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "iconPath",
+       "op": "regex",
+       "value": "goggame-\\d+\\.ico$"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "games",
+   "names": {
+    "tr": "Oyunlar",
+    "en": "Games"
+   }
+  },
+  {
+   "id": "design",
+   "names": {
+    "tr": "Tasarım",
+    "en": "Design"
+   }
+  },
+  {
+   "id": "office",
+   "names": {
+    "tr": "Ofis",
+    "en": "Office"
+   }
+  },
+  {
+   "id": "internet",
+   "names": {
+    "tr": "İnternet",
+    "en": "Internet"
+   }
+  },
+  {
+   "id": "development",
+   "names": {
+    "tr": "Geliştirme",
+    "en": "Development"
+   }
+  },
+  {
+   "id": "video-photo",
+   "names": {
+    "tr": "Video ve fotoğraf",
+    "en": "Video and photo"
+   }
+  },
+  {
+   "id": "utilities",
+   "names": {
+    "tr": "Yardımcı araçlar",
+    "en": "Utilities"
+   }
+  },
+  {
+   "id": "communication",
+   "names": {
+    "tr": "İletişim",
+    "en": "Communication"
+   }
+  },
+  {
+   "id": "media",
+   "names": {
+    "tr": "Medya",
+    "en": "Media"
+   }
+  },
+  {
+   "id": "hardware",
+   "names": {
+    "tr": "Donanım",
+    "en": "Hardware"
+   }
+  },
+  {
+   "id": "web-apps",
+   "names": {
+    "tr": "Web uygulamaları",
+    "en": "Web apps"
+   }
+  },
+  {
+   "id": "security",
+   "names": {
+    "tr": "Güvenlik",
+    "en": "Security"
+   }
+  }
+ ],
+ "apps": [
+  {
+   "id": "adobe-creative-cloud",
+   "name": "Adobe Creative Cloud",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "creative cloud.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "creative cloud"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "creative cloud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-photoshop",
+   "name": "Adobe Photoshop",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "photoshop.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "photoshop"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "photoshop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-illustrator",
+   "name": "Adobe Illustrator",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "illustrator.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "illustrator"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "illustrator"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-premiere-pro",
+   "name": "Adobe Premiere Pro",
+   "publisherId": "adobe",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "adobe premiere pro.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "premiere pro"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "premiere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-after-effects",
+   "name": "Adobe After Effects",
+   "publisherId": "adobe",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "afterfx.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "after effects"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "after effects"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-lightroom-classic",
+   "name": "Adobe Lightroom Classic",
+   "publisherId": "adobe",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "lightroom classic"
+      }
+     ]
+    },
+    {
+     "weight": 0.55,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "lightroom classic"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "lightroom classic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-lightroom",
+   "name": "Adobe Lightroom",
+   "publisherId": "adobe",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "lightroom.exe"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "classic"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "classic"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "classic"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "lightroom"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "classic"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "classic"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "classic"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "lightroom"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "classic"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "classic"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "classic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-indesign",
+   "name": "Adobe InDesign",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "indesign.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "indesign"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "indesign"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-acrobat",
+   "name": "Adobe Acrobat",
+   "publisherId": "adobe",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "acrobat.exe"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "reader"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "reader"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "adobe acrobat"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "reader"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "reader"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "acrobat"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "reader"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "reader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-acrobat-reader",
+   "name": "Adobe Acrobat Reader",
+   "publisherId": "adobe",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "acrord32.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "acrord64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "acrobat reader"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "acrobat reader"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "adobe reader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-audition",
+   "name": "Adobe Audition",
+   "publisherId": "adobe",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^adobe audition.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "audition"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "audition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-animate",
+   "name": "Adobe Animate",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "animate.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "adobe animate"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "adobe animate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-media-encoder",
+   "name": "Adobe Media Encoder",
+   "publisherId": "adobe",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "adobe media encoder.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "media encoder"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "media encoder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-dreamweaver",
+   "name": "Adobe Dreamweaver",
+   "publisherId": "adobe",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "dreamweaver.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "dreamweaver"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "dreamweaver"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-substance-3d",
+   "name": "Adobe Substance 3D",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^adobe substance 3d.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "substance 3d"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "substance 3d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adobe-xd",
+   "name": "Adobe XD",
+   "publisherId": "adobe",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "adobe xd.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "adobe xd"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "adobe xd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-word",
+   "name": "Microsoft Word",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "winword.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft word"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "microsoft word"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "word"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-excel",
+   "name": "Microsoft Excel",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "excel.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft excel"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "microsoft excel"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "excel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-powerpoint",
+   "name": "Microsoft PowerPoint",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "powerpnt.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft powerpoint"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "microsoft powerpoint"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "powerpoint"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-outlook",
+   "name": "Microsoft Outlook",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "outlook.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "olk.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft outlook"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "outlook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-onenote",
+   "name": "Microsoft OneNote",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "onenote.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "onenote"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "onenote"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-access",
+   "name": "Microsoft Access",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "msaccess.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft access"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "access"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-teams",
+   "name": "Microsoft Teams",
+   "publisherId": "microsoft",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "ms-teams.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "teams.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft teams"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "microsoft teams"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "teams"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-onedrive",
+   "name": "OneDrive",
+   "publisherId": "microsoft",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "onedrive.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "onedrive"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "onedrive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-visual-studio",
+   "name": "Visual Studio",
+   "publisherId": "microsoft",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "devenv.exe"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "code"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "code"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "visual studio"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "code"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "code"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "visual studio"
+      },
+      {
+       "field": "product",
+       "op": "notContains",
+       "value": "code"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "code"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-vscode",
+   "name": "Visual Studio Code",
+   "publisherId": "microsoft",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "code.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "visual studio code"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "visual studio code"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "vs code"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-365",
+   "name": "Microsoft 365",
+   "publisherId": "microsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft 365"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "microsoft 365"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-paint",
+   "name": "Paint",
+   "publisherId": "microsoft",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "mspaint.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "paint"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-notepad",
+   "name": "Notepad",
+   "publisherId": "microsoft",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "notepad.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "notepad"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "not defteri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-powertoys",
+   "name": "PowerToys",
+   "publisherId": "microsoft",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "powertoys.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "powertoys.settingsui.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "powertoys"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-pc-manager",
+   "name": "Microsoft PC Manager",
+   "publisherId": "microsoft",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "pcmanager.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "pc manager"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ms-edge",
+   "name": "Microsoft Edge",
+   "publisherId": "microsoft",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "msedge.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--app-id="
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "microsoft edge"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--app-id="
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "microsoft edge"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--app-id="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xbox-app",
+   "name": "Xbox",
+   "publisherId": "microsoft",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "xbox",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "xboxpcapp.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "gamingapp.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "xbox"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "google-chrome",
+   "name": "Google Chrome",
+   "publisherId": "google",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "chrome.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--app-id="
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "google chrome"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--app-id="
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "google chrome"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--app-id="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "google-drive",
+   "name": "Google Drive",
+   "publisherId": "google",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "googledrivefs.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "google drive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "google-earth",
+   "name": "Google Earth",
+   "publisherId": "google",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "googleearth.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "google earth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "google-play-games",
+   "name": "Google Play Games",
+   "publisherId": "google",
+   "categoryId": "games",
+   "kind": "launcher",
+   "rules": [
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "google play games"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "android-studio",
+   "name": "Android Studio",
+   "publisherId": "google",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "studio64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "studio.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "android studio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firefox",
+   "name": "Mozilla Firefox",
+   "publisherId": "mozilla",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "firefox.exe"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "tor browser"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "tor"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "firefox"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "tor browser"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "tor"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "firefox"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "tor browser"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "tor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opera",
+   "name": "Opera",
+   "publisherId": "opera",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "opera.exe"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "opera gx"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "gx"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "opera"
+      },
+      {
+       "field": "targetPath",
+       "op": "notContains",
+       "value": "opera gx"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "gx"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opera-gx",
+   "name": "Opera GX",
+   "publisherId": "opera",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.55,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "opera gx"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "opera gx"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brave",
+   "name": "Brave",
+   "publisherId": "brave",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "brave.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "brave"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "brave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vivaldi",
+   "name": "Vivaldi",
+   "publisherId": "vivaldi",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "vivaldi.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "vivaldi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tor-browser",
+   "name": "Tor Browser",
+   "publisherId": "tor-project",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.55,
+     "all": [
+      {
+       "field": "targetPath",
+       "op": "contains",
+       "value": "tor browser"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "tor browser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arc-browser",
+   "name": "Arc",
+   "publisherId": "browser-company",
+   "categoryId": "internet",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "arc.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "arc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intellij-idea",
+   "name": "IntelliJ IDEA",
+   "publisherId": "jetbrains",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "idea64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "idea.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "intellij idea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pycharm",
+   "name": "PyCharm",
+   "publisherId": "jetbrains",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "pycharm64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "pycharm.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "pycharm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "webstorm",
+   "name": "WebStorm",
+   "publisherId": "jetbrains",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "webstorm64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "webstorm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phpstorm",
+   "name": "PhpStorm",
+   "publisherId": "jetbrains",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "phpstorm64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "phpstorm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetbrains-rider",
+   "name": "JetBrains Rider",
+   "publisherId": "jetbrains",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "rider64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "jetbrains rider"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clion",
+   "name": "CLion",
+   "publisherId": "jetbrains",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "clion64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "clion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eclipse",
+   "name": "Eclipse",
+   "publisherId": "eclipse",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "eclipse.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "eclipse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netbeans",
+   "name": "NetBeans",
+   "publisherId": "apache",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "netbeans64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "netbeans.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "netbeans"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github-desktop",
+   "name": "GitHub Desktop",
+   "publisherId": "github",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "githubdesktop.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "github desktop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "git-tools",
+   "name": "Git",
+   "publisherId": "git",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "git-bash.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "git-gui.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "git bash"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "git gui"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "docker-desktop",
+   "name": "Docker Desktop",
+   "publisherId": "docker",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "docker desktop.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "docker desktop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "publisherId": "postman",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "postman.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "postman"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "publisherId": "nodejs",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "node.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "node.js"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blender",
+   "name": "Blender",
+   "publisherId": "blender",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "blender.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "blender-launcher.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "blender"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unity-hub",
+   "name": "Unity Hub",
+   "publisherId": "unity",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "unity hub.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "unity hub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unity-editor",
+   "name": "Unity Editor",
+   "publisherId": "unity",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "unity.exe"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "hub"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "unity 20"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "hub"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "unity editor"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "hub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unreal-engine",
+   "name": "Unreal Engine",
+   "publisherId": "epic-games",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "unrealeditor.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "ue4editor.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "unreal engine"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "unreal editor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "godot",
+   "name": "Godot",
+   "publisherId": "godot",
+   "categoryId": "development",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^godot.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "godot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "autocad",
+   "name": "Autodesk AutoCAD",
+   "publisherId": "autodesk",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "acad.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "autocad"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "autocad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maya",
+   "name": "Autodesk Maya",
+   "publisherId": "autodesk",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "maya.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "autodesk maya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3ds-max",
+   "name": "Autodesk 3ds Max",
+   "publisherId": "autodesk",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "3dsmax.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "3ds max"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "autodesk-fusion",
+   "name": "Autodesk Fusion",
+   "publisherId": "autodesk",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "fusion360.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "autodesk fusion"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "fusion 360"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sketchup",
+   "name": "SketchUp",
+   "publisherId": "trimble",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "sketchup.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "sketchup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "publisherId": "figma",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "figma.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "figma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "davinci-resolve",
+   "name": "DaVinci Resolve",
+   "publisherId": "blackmagic",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "resolve.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "davinci resolve"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obs-studio",
+   "name": "OBS Studio",
+   "publisherId": "obs-project",
+   "categoryId": "video-photo",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "obs64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "obs32.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "obs studio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gimp",
+   "name": "GIMP",
+   "publisherId": "gimp",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^gimp.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "gimp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krita",
+   "name": "Krita",
+   "publisherId": "krita",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "krita.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "krita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inkscape",
+   "name": "Inkscape",
+   "publisherId": "inkscape",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "inkscape.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "inkscape"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "affinity-photo",
+   "name": "Affinity Photo",
+   "publisherId": "serif",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "affinity photo"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "affinity photo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "affinity-designer",
+   "name": "Affinity Designer",
+   "publisherId": "serif",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "affinity designer"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "affinity designer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "affinity-publisher",
+   "name": "Affinity Publisher",
+   "publisherId": "serif",
+   "categoryId": "design",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "affinity publisher"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "affinity publisher"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discord",
+   "name": "Discord",
+   "publisherId": "discord",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "discord.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "args",
+       "op": "contains",
+       "value": "--processstart discord.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "discord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whatsapp",
+   "name": "WhatsApp",
+   "publisherId": "whatsapp",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "whatsapp.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "whatsapp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slack",
+   "name": "Slack",
+   "publisherId": "slack",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "slack.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "slack"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "publisherId": "zoom",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "zoom.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "zoom"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "zoom workplace"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skype",
+   "name": "Skype",
+   "publisherId": "microsoft",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "skype.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "skype"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signal",
+   "name": "Signal",
+   "publisherId": "signal",
+   "categoryId": "communication",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "signal.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "signal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "publisherId": "spotify",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "spotify.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "spotify"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "spotify"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vlc",
+   "name": "VLC Media Player",
+   "publisherId": "videolan",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "vlc.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "vlc media player"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "musicbee",
+   "name": "MusicBee",
+   "publisherId": "musicbee",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "musicbee.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "musicbee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plex",
+   "name": "Plex",
+   "publisherId": "plex",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "plex.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "plex"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kodi",
+   "name": "Kodi",
+   "publisherId": "kodi",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "kodi.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "kodi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "categoryId": "media",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "netflix"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7zip",
+   "name": "7-Zip",
+   "publisherId": "igor-pavlov",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "7zfm.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "7-zip"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "winrar",
+   "name": "WinRAR",
+   "publisherId": "rarlab",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "winrar.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "winrar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "everything",
+   "name": "Everything",
+   "publisherId": "voidtools",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "everything.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "everything"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sharex-app",
+   "name": "ShareX",
+   "publisherId": "sharex",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "sharex.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "sharex"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lightshot",
+   "name": "Lightshot",
+   "publisherId": "skillbrains",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "lightshot.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "lightshot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rufus",
+   "name": "Rufus",
+   "publisherId": "rufus",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^rufus.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "rufus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crystaldiskinfo",
+   "name": "CrystalDiskInfo",
+   "publisherId": "crystaldew",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "diskinfo64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "diskinfo.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "crystaldiskinfo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crystaldiskmark",
+   "name": "CrystalDiskMark",
+   "publisherId": "crystaldew",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "diskmark64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "diskmark.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "crystaldiskmark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hwmonitor",
+   "name": "HWMonitor",
+   "publisherId": "cpuid",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^hwmonitor.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "hwmonitor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hwinfo",
+   "name": "HWiNFO",
+   "publisherId": "realix",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "hwinfo64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "hwinfo32.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "hwinfo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cpu-z",
+   "name": "CPU-Z",
+   "publisherId": "cpuid",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^cpuz.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "cpu-z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gpu-z",
+   "name": "GPU-Z",
+   "publisherId": "techpowerup",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^gpu-?z.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "gpu-z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ccleaner",
+   "name": "CCleaner",
+   "publisherId": "gen-digital",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "ccleaner64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "ccleaner.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "ccleaner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "malwarebytes",
+   "name": "Malwarebytes",
+   "publisherId": "malwarebytes",
+   "categoryId": "security",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "mbam.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "malwarebytes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "norton",
+   "name": "Norton",
+   "publisherId": "gen-digital",
+   "categoryId": "security",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "norton"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "norton"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anydesk",
+   "name": "AnyDesk",
+   "publisherId": "anydesk",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "anydesk.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "anydesk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheat-engine",
+   "name": "Cheat Engine",
+   "publisherId": "cheat-engine",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^cheat ?engine.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "cheat engine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wallpaper-engine",
+   "name": "Wallpaper Engine",
+   "publisherId": "wallpaper-engine",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "wallpaper32.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "wallpaper64.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "wallpaper engine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wemod",
+   "name": "WeMod",
+   "publisherId": "wemod",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "wemod.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "wemod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "openrgb",
+   "name": "OpenRGB",
+   "publisherId": "openrgb",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "openrgb.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "openrgb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pinokio",
+   "name": "Pinokio",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "pinokio.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "pinokio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pdf24",
+   "name": "PDF24",
+   "publisherId": "geek-software",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^pdf24.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "pdf24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bluestacks",
+   "name": "BlueStacks",
+   "publisherId": "bluestacks",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "hd-player.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^bluestacks.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "bluestacks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nmap-zenmap",
+   "name": "Nmap / Zenmap",
+   "publisherId": "nmap",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "args",
+       "op": "contains",
+       "value": "zenmap"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "zenmap"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "nmap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "planetvpn",
+   "name": "PlanetVPN",
+   "publisherId": "planetvpn",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "planetvpn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wps-office",
+   "name": "WPS Office",
+   "publisherId": "kingsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "wps.exe"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "pdf"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "wpsoffice.exe"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "pdf"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "wps office"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "pdf"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "wps office"
+      },
+      {
+       "field": "fileName",
+       "op": "notContains",
+       "value": "pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wps-pdf",
+   "name": "WPS PDF",
+   "publisherId": "kingsoft",
+   "categoryId": "office",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "wps pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epson-tools",
+   "name": "Epson software",
+   "publisherId": "seiko-epson",
+   "categoryId": "utilities",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "epson"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logitech-g-hub",
+   "name": "Logitech G HUB",
+   "publisherId": "logitech",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "lghub.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "g hub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "razer-synapse",
+   "name": "Razer Synapse",
+   "publisherId": "razer",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^razer.*synapse.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "razer synapse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steelseries-gg",
+   "name": "SteelSeries GG",
+   "publisherId": "steelseries",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "steelseriesgg.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "steelseries gg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corsair-icue",
+   "name": "Corsair iCUE",
+   "publisherId": "corsair",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "icue.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "icue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asus-armoury-crate",
+   "name": "ASUS Armoury Crate",
+   "publisherId": "asus",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^armourycrate.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "armoury crate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "msi-center",
+   "name": "MSI Center",
+   "publisherId": "msi",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "regex",
+       "value": "^msi center.*\\.exe$"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "msi center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gigabyte-control-center",
+   "name": "Gigabyte Control Center",
+   "publisherId": "gigabyte",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "gigabyte control center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nvidia-app",
+   "name": "NVIDIA App",
+   "publisherId": "nvidia",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "nvidia app.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "nvidia app"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "nvidia app"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amd-adrenalin",
+   "name": "AMD Software: Adrenalin Edition",
+   "publisherId": "amd",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "radeonsoftware.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "amd software"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intel-graphics-software",
+   "name": "Intel Graphics Software",
+   "publisherId": "intel",
+   "categoryId": "hardware",
+   "kind": "program",
+   "rules": [
+    {
+     "weight": 0.85,
+     "all": [
+      {
+       "field": "product",
+       "op": "contains",
+       "value": "intel graphics software"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "intel graphics software"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steam-client",
+   "name": "Steam",
+   "publisherId": "valve",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "steam",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "steam.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "-applaunch"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "steam"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "-applaunch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epic-games-launcher",
+   "name": "Epic Games Launcher",
+   "publisherId": "epic-games",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "epic-games",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "epicgameslauncher.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "epic games launcher"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubisoft-connect-client",
+   "name": "Ubisoft Connect",
+   "publisherId": "ubisoft",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "ubisoft-connect",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "upc.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "ubisoftconnect.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "ubisoft connect"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ea-app-client",
+   "name": "EA app",
+   "publisherId": "ea",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "ea-app",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "eadesktop.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "ealauncher.exe"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "ea"
+      }
+     ]
+    },
+    {
+     "weight": 0.5,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "equals",
+       "value": "ea app"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "riot-client",
+   "name": "Riot Client",
+   "publisherId": "riot",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "riot-games",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "riotclientservices.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--launch-product"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "riot client"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--launch-product"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "riot istemcisi"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--launch-product"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battle-net-client",
+   "name": "Battle.net",
+   "publisherId": "blizzard",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "battle-net",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "battle.net.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--exec"
+      }
+     ]
+    },
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "battle.net launcher.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--exec"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "battle.net"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "--exec"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gog-galaxy-client",
+   "name": "GOG Galaxy",
+   "publisherId": "gog",
+   "categoryId": "games",
+   "kind": "launcher",
+   "platformId": "gog-galaxy",
+   "rules": [
+    {
+     "weight": 0.8,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "galaxyclient.exe"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "/gameid"
+      }
+     ]
+    },
+    {
+     "weight": 0.45,
+     "all": [
+      {
+       "field": "fileName",
+       "op": "contains",
+       "value": "gog galaxy"
+      },
+      {
+       "field": "args",
+       "op": "notContains",
+       "value": "/gameid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chrome-web-app",
+   "name": "Chrome web app",
+   "categoryId": "web-apps",
+   "kind": "webapp",
+   "rules": [
+    {
+     "weight": 0.95,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "chrome_proxy.exe"
+      },
+      {
+       "field": "args",
+       "op": "contains",
+       "value": "--app-id="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge-web-app",
+   "name": "Edge web app",
+   "categoryId": "web-apps",
+   "kind": "webapp",
+   "rules": [
+    {
+     "weight": 0.95,
+     "all": [
+      {
+       "field": "exeName",
+       "op": "equals",
+       "value": "msedge_proxy.exe"
+      },
+      {
+       "field": "args",
+       "op": "contains",
+       "value": "--app-id="
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

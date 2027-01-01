@@ -1,0 +1,125 @@
+<UserControl x:Class="VeyraUI.App.Views.CategoriesView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:loc="clr-namespace:VeyraUI.App">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="360"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- folder tree -->
+        <Border Style="{StaticResource Card}" Margin="0,0,16,0" Padding="12">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                    <Button Style="{StaticResource IconButton}" Content="&#xE710;" Command="{Binding AddRootCommand}" ToolTip="{loc:T TipAddFolder}"/>
+                    <Button Style="{StaticResource IconButton}" Content="&#xE8F4;" Command="{Binding AddChildCommand}" ToolTip="{loc:T TipAddSubfolder}"/>
+                    <Button Style="{StaticResource IconButton}" Content="&#xE70F;" Command="{Binding RenameCommand}" ToolTip="{loc:T TipRename}"/>
+                    <Button Style="{StaticResource IconButton}" Content="&#xE74D;" Command="{Binding DeleteCommand}" ToolTip="{loc:T TipDelete}"/>
+                    <Button Style="{StaticResource IconButton}" Content="&#xE74A;" Command="{Binding MoveUpCommand}" ToolTip="{loc:T TipMoveUp}"/>
+                    <Button Style="{StaticResource IconButton}" Content="&#xE74B;" Command="{Binding MoveDownCommand}" ToolTip="{loc:T TipMoveDown}"/>
+                </StackPanel>
+                <Grid Grid.Row="1">
+                    <TreeView x:Name="FolderTree" ItemsSource="{Binding Roots}" AllowDrop="True"
+                              PreviewMouseLeftButtonDown="Tree_PreviewMouseLeftButtonDown" PreviewMouseMove="Tree_PreviewMouseMove"
+                              DragOver="Drop_DragOver" Drop="Tree_Drop">
+                        <TreeView.ItemContainerStyle>
+                            <Style TargetType="TreeViewItem" BasedOn="{StaticResource TreeNodeStyle}">
+                                <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}"/>
+                                <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}"/>
+                                <Setter Property="AllowDrop" Value="True"/>
+                            </Style>
+                        </TreeView.ItemContainerStyle>
+                        <TreeView.ItemTemplate>
+                            <HierarchicalDataTemplate ItemsSource="{Binding Children}">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Style="{StaticResource GlyphText}" Text="&#xE8B7;" Foreground="{DynamicResource AccentBrush}" Margin="0,0,8,0" ToolTip="{Binding DiskText}"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding Name}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                                    <StackPanel Grid.Column="2" Orientation="Horizontal">
+                                        <TextBlock Style="{StaticResource GlyphText}" Text="&#xE91B;" FontSize="12" Foreground="{DynamicResource TextMutedBrush}" Margin="0,0,8,0" Visibility="{Binding HasLogo, Converter={StaticResource BoolToVis}}"/>
+                                        <TextBlock Text="{Binding CountText}" Foreground="{DynamicResource TextMutedBrush}"/>
+                                    </StackPanel>
+                                </Grid>
+                            </HierarchicalDataTemplate>
+                        </TreeView.ItemTemplate>
+                    </TreeView>
+                    <TextBlock Text="{loc:T CategoriesEmpty}" Style="{StaticResource Muted}" Margin="8" Visibility="{Binding HasFolders, Converter={StaticResource InvBoolToVis}}"/>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <!-- right: contents -->
+        <Border Grid.Column="1" Style="{StaticResource Card}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{Binding SelectedTitle}"/>
+                    <WrapPanel Margin="0,12,0,0">
+                        <Button Content="{loc:T SetLogoButton}" Command="{Binding SetLogoCommand}" Margin="0,0,8,8"/>
+                        <Button Content="{loc:T LogoFromShortcutButton}" Command="{Binding LogoFromShortcutCommand}" Margin="0,0,8,8"/>
+                        <Button Content="{loc:T ClearLogoButton}" Command="{Binding ClearLogoCommand}" Margin="0,0,8,8"/>
+                        <Button Content="{loc:T CreateFoldersButton}" Command="{Binding MaterializeCommand}" Margin="0,0,8,8"/>
+                    </WrapPanel>
+                </StackPanel>
+                <Grid Grid.Row="1" Margin="0,6,0,10">
+                    <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding ShowLoose}" Content="{loc:T ShowDesktopItems}" HorizontalAlignment="Left" MinWidth="320"/>
+                    <Button HorizontalAlignment="Right" Content="{loc:T MoveSelectedHere}" Command="{Binding MoveSelectedHereCommand}"
+                            Visibility="{Binding ShowLoose, Converter={StaticResource BoolToVis}}"/>
+                </Grid>
+                <Grid Grid.Row="2">
+                    <ListBox x:Name="FolderList" ItemsSource="{Binding FolderShortcuts}" SelectionMode="Extended"
+                             Visibility="{Binding ShowLoose, Converter={StaticResource InvBoolToVis}}" PreviewMouseLeftButtonDown="List_PreviewMouseLeftButtonDown" PreviewMouseMove="List_PreviewMouseMove">
+                        <ListBox.ItemContainerStyle>
+                            <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                                <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}"/>
+                            </Style>
+                        </ListBox.ItemContainerStyle>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="{Binding FileName}" TextTrimming="CharacterEllipsis"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding LocationText}" Style="{StaticResource Muted}"/>
+                                </Grid>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                    <ListBox x:Name="LooseList" ItemsSource="{Binding LooseShortcuts}" SelectionMode="Extended"
+                             Visibility="{Binding ShowLoose, Converter={StaticResource BoolToVis}}" PreviewMouseLeftButtonDown="List_PreviewMouseLeftButtonDown" PreviewMouseMove="List_PreviewMouseMove">
+                        <ListBox.ItemContainerStyle>
+                            <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                                <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}"/>
+                            </Style>
+                        </ListBox.ItemContainerStyle>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="{Binding FileName}" TextTrimming="CharacterEllipsis"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding LocationText}" Style="{StaticResource Muted}"/>
+                                </Grid>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                    <TextBlock Text="{loc:T DragHint}" Style="{StaticResource Muted}" VerticalAlignment="Bottom" Margin="4,0,0,0"/>
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

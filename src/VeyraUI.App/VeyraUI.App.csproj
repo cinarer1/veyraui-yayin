@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>VeyraUI</AssemblyName>
+    <Product>VeyraUI</Product>
+    <ApplicationIcon>veyraui.ico</ApplicationIcon>
+    <RootNamespace>VeyraUI.App</RootNamespace>
+    <StartupObject>VeyraUI.App.Program</StartupObject>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- own Main (Velopack must run before WPF), so App.xaml is a normal page -->
+    <ApplicationDefinition Remove="App.xaml" />
+    <Page Include="App.xaml" />
+    <Resource Include="veyraui-128.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- where updates come from; empty means "this build cannot update". Set by release.cmd -->
+    <AssemblyMetadata Include="VeyraUIUpdateUrl" Value="$(VeyraUIUpdateUrl)" Condition="'$(VeyraUIUpdateUrl)' != ''" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(StoreBuild)' != 'true'">
+    <!-- keep equal to the vpk tool version in release.cmd and update-test.cmd -->
+    <PackageReference Include="Velopack" Version="1.2.161" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(StoreBuild)' == 'true'">
+    <Compile Remove="Updates/**/*.cs;Services/StartupRegistration.cs;TraySelfTest.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\VeyraUI.Presentation\VeyraUI.Presentation.csproj" />
+    <ProjectReference Include="..\VeyraUI.Core\VeyraUI.Core.csproj" />
+    <ProjectReference Include="..\VeyraUI.Storage.Sqlite\VeyraUI.Storage.Sqlite.csproj" />
+    <ProjectReference Include="..\VeyraUI.Windows\VeyraUI.Windows.csproj" />
+  </ItemGroup>
+</Project>

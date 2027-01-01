@@ -1,0 +1,98 @@
+<Window x:Class="VeyraUI.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:VeyraUI.App"
+        xmlns:vm="clr-namespace:VeyraUI.Presentation.ViewModels;assembly=VeyraUI.Presentation"
+        xmlns:views="clr-namespace:VeyraUI.App.Views"
+        Title="VeyraUI" Width="1280" Height="820" MinWidth="1000" MinHeight="640" WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource BgBrush}" Foreground="{DynamicResource TextBrush}"
+        FontFamily="Segoe UI Variable Text, Segoe UI" FontSize="13" UseLayoutRounding="True">
+    <Window.Resources>
+        <DataTemplate DataType="{x:Type vm:OverviewViewModel}"><views:OverviewView/></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:OrganizeViewModel}"><views:OrganizeView/></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:CategoriesViewModel}"><views:CategoriesView/></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:PlatformsViewModel}"><views:PlatformsView/></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:SettingsViewModel}"><views:SettingsView/></DataTemplate>
+        <DataTemplate DataType="{x:Type vm:WizardViewModel}"><views:WizardView/></DataTemplate>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="236"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- sidebar -->
+        <Border IsEnabled="{Binding IsWizardClosed}" Background="{DynamicResource SidebarBrush}" BorderBrush="{DynamicResource LineBrush}" BorderThickness="0,0,1,0">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="22,24,20,20">
+                    <Image Source="veyraui-128.png" Width="32" Height="32" RenderOptions.BitmapScalingMode="HighQuality"/>
+                    <TextBlock Text="VeyraUI" FontSize="20" FontWeight="SemiBold" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                </StackPanel>
+                <TextBlock DockPanel.Dock="Bottom" Text="{loc:T SidebarPromise}" Style="{StaticResource Muted}" FontSize="12" Margin="22,12,18,20"/>
+                <ListBox ItemsSource="{Binding NavItems}" SelectedItem="{Binding Selected, Mode=TwoWay}" ItemContainerStyle="{StaticResource NavItemStyle}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Style="{StaticResource GlyphText}" Text="{Binding Glyph}" Width="24"/>
+                                <TextBlock Text="{Binding Title}" Margin="8,0,0,0" VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+        </Border>
+
+        <!-- content -->
+        <Grid Grid.Column="1" IsEnabled="{Binding IsWizardClosed}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid Margin="32,24,32,6">
+                <TextBlock Style="{StaticResource H1}" Text="{Binding Selected.Title}"/>
+                <Button HorizontalAlignment="Right" VerticalAlignment="Center" Command="{Binding RefreshCommand}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource GlyphText}" Text="&#xE72C;" Margin="0,0,8,0"/>
+                        <TextBlock Text="{loc:T RescanButton}"/>
+                    </StackPanel>
+                </Button>
+            </Grid>
+            <ContentControl Grid.Row="1" Content="{Binding CurrentPage}" Margin="32,8,32,24"/>
+        </Grid>
+
+        <!-- toasts -->
+        <ItemsControl Grid.Column="1" ItemsSource="{Binding Services.Toasts}" VerticalAlignment="Bottom" HorizontalAlignment="Right" Margin="24" MaxWidth="460">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Border Background="{DynamicResource ToastBrush}" BorderThickness="1,1,1,1" CornerRadius="10" Padding="14,10" Margin="0,8,0,0"
+                            BorderBrush="{Binding Kind, Converter={StaticResource ToastBrushConverter}}">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding Text}" TextWrapping="Wrap" VerticalAlignment="Center"/>
+                            <Button Grid.Column="1" Style="{StaticResource IconButton}" Content="&#xE711;" Command="{Binding DismissCommand}" Margin="10,0,0,0" MinHeight="26" Padding="4"/>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+        <!-- first-run wizard -->
+        <Grid Grid.ColumnSpan="2" Background="{DynamicResource OverlayBrush}" Visibility="{Binding IsWizardOpen, Converter={StaticResource BoolToVis}}">
+            <ContentControl Content="{Binding Wizard}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Grid>
+
+        <!-- busy -->
+        <Grid Grid.ColumnSpan="2" Background="{DynamicResource OverlayBrush}" Visibility="{Binding Services.IsBusy, Converter={StaticResource BoolToVis}}">
+            <Border Style="{StaticResource Card}" HorizontalAlignment="Center" VerticalAlignment="Center" Padding="28,22" MinWidth="300">
+                <StackPanel>
+                    <TextBlock Text="{Binding Services.BusyText}" HorizontalAlignment="Center" Margin="0,0,0,14"/>
+                    <ProgressBar IsIndeterminate="True" Height="4" Foreground="{DynamicResource AccentBrush}" Background="{DynamicResource LineBrush}" BorderThickness="0"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
