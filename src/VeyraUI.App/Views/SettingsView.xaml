@@ -1,0 +1,125 @@
+<UserControl x:Class="VeyraUI.App.Views.SettingsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:loc="clr-namespace:VeyraUI.App">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel MaxWidth="820" HorizontalAlignment="Left">
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{loc:T SettingsAppearance}" Margin="0,0,0,12"/>
+                    <Grid Margin="0,0,0,10">
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="240"/></Grid.ColumnDefinitions>
+                        <TextBlock Text="{loc:T SettingTheme}" VerticalAlignment="Center"/>
+                        <ComboBox Grid.Column="1" SelectedIndex="{Binding ThemeIndex, Mode=TwoWay}">
+                            <ComboBoxItem Content="{loc:T ThemeSystem}"/><ComboBoxItem Content="{loc:T ThemeDark}"/><ComboBoxItem Content="{loc:T ThemeLight}"/><ComboBoxItem Content="{loc:T ThemeAurora}"/>
+                        </ComboBox>
+                    </Grid>
+                    <Grid Margin="0,0,0,10">
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="240"/></Grid.ColumnDefinitions>
+                        <TextBlock Text="{loc:T SettingLanguage}" VerticalAlignment="Center"/>
+                        <ComboBox Grid.Column="1" SelectedIndex="{Binding LanguageIndex, Mode=TwoWay}">
+                            <ComboBoxItem Content="{loc:T LangAuto}"/><ComboBoxItem Content="Türkçe"/><ComboBoxItem Content="English"/>
+                        </ComboBox>
+                    </Grid>
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="240"/></Grid.ColumnDefinitions>
+                        <TextBlock Text="{loc:T SettingIconStyle}" VerticalAlignment="Center"/>
+                        <ComboBox Grid.Column="1" SelectedIndex="{Binding IconStyleIndex, Mode=TwoWay}">
+                            <ComboBoxItem Content="{loc:T IconStyleBadge}"/><ComboBoxItem Content="{loc:T IconStyleLogo}"/>
+                        </ComboBox>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+                <StackPanel>
+                    <TextBlock Text="{loc:T SettingsUpdates}" Style="{StaticResource H2}" Margin="0,0,0,8"/>
+                    <TextBlock Text="Güncellemeler Microsoft Store üzerinden alınır." TextWrapping="Wrap" Visibility="{Binding ShowStoreUpdateNotice, Converter={StaticResource BoolToVis}}"/>
+                    <StackPanel Visibility="{Binding ShowDirectUpdates, Converter={StaticResource BoolToVis}}">
+                    <StackPanel DataContext="{Binding Updater}">
+                        <TextBlock Text="{Binding VersionText}" Style="{StaticResource Muted}"/>
+                        <TextBlock Text="{Binding StatusText}" TextWrapping="Wrap" Margin="0,4,0,8"/>
+                        <ProgressBar Minimum="0" Maximum="100" Value="{Binding Percent, Mode=OneWay}" Height="6" Margin="0,0,0,8" Visibility="{Binding IsDownloading, Converter={StaticResource BoolToVis}}"/>
+                        <WrapPanel>
+                            <Button Content="{loc:T UpdateCheckButton}" Command="{Binding CheckCommand}" Margin="0,0,10,0"/>
+                            <Button Content="{loc:T UpdateDownloadButton}" Command="{Binding DownloadCommand}" Margin="0,0,10,0" Visibility="{Binding CanDownload, Converter={StaticResource BoolToVis}}"/>
+                            <Button Content="{loc:T UpdateInstallButton}" Command="{Binding InstallCommand}" Visibility="{Binding CanInstall, Converter={StaticResource BoolToVis}}"/>
+                        </WrapPanel>
+                    </StackPanel>
+                    <CheckBox Content="{loc:T SettingCheckForUpdates}" IsChecked="{Binding CheckForUpdates}" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14" Visibility="{Binding ShowDirectUpdates, Converter={StaticResource BoolToVis}}">
+                <StackPanel DataContext="{Binding Rules}">
+                    <TextBlock Text="{loc:T SettingsRules}" Style="{StaticResource H2}" Margin="0,0,0,8"/>
+                    <TextBlock Text="{Binding StatusText}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+                    <WrapPanel>
+                        <Button Content="{loc:T RulesCheckButton}" Command="{Binding CheckCommand}" Margin="0,0,10,0"/>
+                        <Button Content="{loc:T RulesRemoveButton}" Command="{Binding RemoveCommand}" Visibility="{Binding HasDownload, Converter={StaticResource BoolToVis}}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{loc:T SettingsBehavior}" Margin="0,0,0,12"/>
+                    <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding SuggestDemoFolder}" Content="{loc:T SettingDemoFolder}" Margin="0,0,0,12"/>
+                    <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding NotificationsEnabled}" Content="{loc:T SettingNotifications}" Margin="0,0,0,12"/>
+                    <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding BackgroundWatch}" Content="{loc:T SettingBackgroundWatch}" Margin="0,0,0,12"/>
+                    <CheckBox Style="{StaticResource SwitchStyle}" IsChecked="{Binding StartWithWindows}" Content="{loc:T SettingStartWithWindows}" Margin="0,0,0,12" Visibility="{Binding ShowDirectUpdates, Converter={StaticResource BoolToVis}}"/>
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="120"/></Grid.ColumnDefinitions>
+                        <TextBlock Text="{loc:T SettingScanInterval}" VerticalAlignment="Center"/>
+                        <TextBox Grid.Column="1" Text="{Binding ScanIntervalMinutes, UpdateSourceTrigger=LostFocus}"/>
+                    </Grid>
+                    <TextBlock Style="{StaticResource Muted}" Text="{loc:T SettingBackgroundHint}" FontSize="12" Margin="0,10,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+                <StackPanel>
+                    <Grid Margin="0,0,0,10">
+                        <TextBlock Style="{StaticResource H2}" Text="{loc:T SettingsBackups}"/>
+                        <Button HorizontalAlignment="Right" Content="{loc:T CreateBackupButton}" Command="{Binding CreateBackupCommand}"/>
+                    </Grid>
+                    <TextBlock Style="{StaticResource Muted}" Text="{loc:T BackupsHint}" Margin="0,0,0,8"/>
+                    <TextBlock Style="{StaticResource Muted}" Text="{loc:T BackupsEmpty}" Visibility="{Binding Backups.Count, Converter={StaticResource ZeroToVisible}}"/>
+                    <ItemsControl ItemsSource="{Binding Backups}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Margin="0,4">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding When}"/>
+                                        <TextBlock Text="{Binding Label}" Style="{StaticResource Muted}" FontSize="12"/>
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                                        <TextBlock Text="{Binding Files}" Style="{StaticResource Muted}" VerticalAlignment="Center" Margin="0,0,14,0"/>
+                                        <Button Content="{loc:T RestoreButton}" Command="{Binding RestoreCommand}"/>
+                                    </StackPanel>
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource H2}" Text="{loc:T SettingsTools}" Margin="0,0,0,12"/>
+                    <WrapPanel>
+                        <Button Content="{loc:T RepairIconsButton}" Command="{Binding RepairIconsCommand}" Margin="0,0,10,8"/>
+                        <Button Content="{loc:T ReportButton}" Command="{Binding ReportCommand}" Margin="0,0,10,8"/>
+                        <Button Content="{loc:T OpenDataFolderButton}" Command="{Binding OpenDataFolderCommand}" Margin="0,0,10,8"/>
+                        <Button Content="{loc:T ExportSettingsButton}" Command="{Binding ExportSettingsCommand}" Margin="0,0,10,8"/>
+                        <Button Content="{loc:T ImportSettingsButton}" Command="{Binding ImportSettingsCommand}" Margin="0,0,10,8"/>
+                    </WrapPanel>
+                    <TextBlock Text="{loc:T SettingsArchiveHint}" Style="{StaticResource Muted}" FontSize="12" TextWrapping="Wrap"/>
+                    <TextBlock Text="{Binding DataFolder}" Style="{StaticResource Muted}" FontSize="12" Margin="0,6,0,0"/>
+                    <TextBlock Text="{Binding VersionText}" Style="{StaticResource Muted}" FontSize="12" Margin="0,4,0,0"/>
+                    <TextBlock Text="{loc:T PrivacyNote}" Style="{StaticResource Muted}" FontSize="12" Margin="0,10,0,0"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
